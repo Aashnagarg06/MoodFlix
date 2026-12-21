@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | MOODFLIX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="website.css">
+
+  
+  <style>
+    .page-hero { display: flex; align-items: center; min-height: 330px; padding: 3rem 2rem; background: linear-gradient(90deg, var(--navy) 0%, rgba(8, 13, 20, 0.7) 45%, rgba(8, 13, 20, 0) 100%), url("images/hogwarts.jpg") right center / cover no-repeat, var(--navy); }
+    .page-hero-text { width: 100%; max-width: 1400px; margin: 0 auto; }
+    .eyebrow { font-family: var(--font-head); font-size: 0.85rem; letter-spacing: 0.15em; color: var(--antique); }
+    .page-title { font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 400; font-variant: small-caps; line-height: 1.1; text-shadow: 0 0 30px rgba(217, 182, 129, 0.35); }
+    .page-sub { font-size: 1.6rem; }
+    .section-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
+    .section-head h2 { font-size: 1.5rem; font-variant: small-caps; letter-spacing: 0.06em; font-weight: 400; }
+    .section-head::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(217, 182, 129, 0.6), transparent); }
+    .block { margin-bottom: 3rem; }
+    .panel { padding: 1.6rem; border: var(--border); border-radius: 12px; background: rgba(16, 24, 32, 0.88); box-shadow: inset 0 0 24px rgba(217, 182, 129, 0.08); }
+    .panel h3 { font-family: var(--font-body); font-size: 1.5rem; color: var(--gold); margin-bottom: 0.4rem; }
+    .panel p + p { margin-top: 0.8rem; }
+    .contact-layout { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; }
+    .contact-layout .form { text-align: left; }
+    .field textarea { width: 100%; min-height: 150px; padding: 0.65rem 0.9rem; resize: vertical; background: rgba(8, 13, 20, 0.7); border: var(--border); border-radius: 4px; color: var(--ivory); font-family: var(--font-body); font-size: 1.1rem; }
+    .field textarea:focus { outline: none; box-shadow: var(--glow); }
+    .info-list { display: grid; gap: 1.2rem; }
+    .info-list .btn { margin: 0.3rem 0.3rem 0 0; }
+    details { padding: 1rem 1.3rem; margin-bottom: 0.8rem; border: var(--border); border-radius: 10px; background: rgba(16, 24, 32, 0.88); }
+    summary { cursor: pointer; font-family: var(--font-head); font-size: 0.95rem; letter-spacing: 0.05em; color: var(--gold); }
+    details p { margin-top: 0.7rem; }
+    @media (max-width: 800px) { .contact-layout { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+ 
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="website.html">&#10023; MOODFLIX</a>
+      <ul class="nav-links">
+        <li><a href="website.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="genres.html">Genres</a></li>
+        <li><a href="watchlist.html">Watchlist</a></li>
+      </ul>
+      <div class="nav-actions">
+        <input class="search" type="search" placeholder="Search movies" aria-label="Search movies">
+        <a class="btn" href="signin.html">Sign In</a>
+        <a class="btn btn-gold" href="register.html">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+   
+    <section class="page-hero">
+      <div class="page-hero-text">
+        <span class="eyebrow">&#10022; CONTACT US</span>
+        <h1 class="page-title">Get in Touch</h1>
+        <p class="page-sub">We would love to hear from you.</p>
+      </div>
+    </section>
+
+    <div class="section">
+
+      <section class="block contact-layout">
+
+       
+        <div class="panel">
+          <h3>Send us a message</h3>
+          <form class="form" action="#" method="post">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" placeholder="Your full name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="How can we help?" required>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here" required></textarea>
+            </div>
+            <button class="btn btn-gold btn-wide" type="submit">Send Message</button>
+          </form>
+        </div>
+
+        
+        <div class="info-list">
+          <div class="panel">
+            <h3>Email</h3>
+            <p>hello@moodflix.example</p>
+          </div>
+          <div class="panel">
+            <h3>Follow Us</h3>
+            <p>Join the MOODFLIX community.</p>
+            <a class="btn" href="#">Facebook</a><a class="btn" href="#">Instagram</a><a class="btn" href="#">X</a><a class="btn" href="#">YouTube</a>
+          </div>
+        </div>
+      </section>
+
+   
+      <section class="block">
+        <div class="section-head"><h2>&#10022; Common Questions</h2></div>
+        <details>
+          <summary>How do I find a movie for my mood?</summary>
+          <p>Open the Genres page, pick a genre, and you will see our top pick and recommendations for it.</p>
+        </details>
+        <details>
+          <summary>How does the watchlist work?</summary>
+          <p>Press "Add to Watchlist" on a movie to save it, then find all your saved films on the Watchlist page.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>You can browse freely. Create an account on the Register page to keep your watchlist.</p>
+        </details>
+        <details>
+          <summary>How can I suggest a movie?</summary>
+          <p>Send us a message using the form above and tell us which film you would like to see added.</p>
+        </details>
+      </section>
+
+    </div>
+  </main>
+
+  
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <a class="logo" href="website.html">&#10023; MOODFLIX</a>
+        <p class="tagline">Find the film that fits your mood.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="YouTube">&#9654;</a>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 MOODFLIX. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

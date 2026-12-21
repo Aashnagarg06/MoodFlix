@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Genres | MOODFLIX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="website.css">
+
+ 
+  <style>
+    .genre-nav { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1rem; }
+    .genre-nav a { padding: 0.55rem 1.2rem; border: var(--border); border-radius: 999px; background: rgba(16, 24, 32, 0.8); transition: background 0.3s, color 0.3s, box-shadow 0.3s; }
+    .genre-nav a:hover { background: var(--antique); color: var(--navy); box-shadow: var(--glow); }
+    .genre-section { padding-top: 2rem; scroll-margin-top: 5rem; }
+    .section-head span { order: 2; font-style: italic; color: var(--antique); }
+    .movie-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 1.4rem; padding: 1rem 0.5rem; }
+    .mcard h3 { font-family: var(--font-body); font-size: 1.1rem; color: var(--ivory); margin-top: 0.7rem; line-height: 1.25; }
+    .mcard p { color: var(--antique); font-size: 1rem; }
+    .empty-genre { padding: 2rem; text-align: center; border: var(--border); border-radius: 10px; background: rgba(16, 24, 32, 0.7); color: var(--antique); }
+  </style>
+</head>
+<body>
+
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="website.html">&#10023; MOODFLIX</a>
+      <ul class="nav-links">
+        <li><a href="website.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a class="active" href="genres.html">Genres</a></li>
+        <li><a href="watchlist.html">Watchlist</a></li>
+      </ul>
+      <div class="nav-actions">
+        <input class="search" type="search" placeholder="Search movies" aria-label="Search movies">
+        <a class="btn" href="signin.html">Sign In</a>
+        <a class="btn btn-gold" href="register.html">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+   
+    <section class="page-hero">
+      <div class="page-hero-text">
+        <span class="eyebrow">&#10022; GENRES</span>
+        <h1 class="page-title">Browse by Genre</h1>
+        <p class="page-sub">Pick a mood and find your next favourite film.</p>
+      </div>
+    </section>
+
+    <div class="section section-wide">
+
+     
+      <nav class="genre-nav" aria-label="Genres">
+        <a href="#fantasy">Fantasy</a>
+        <a href="#scifi">Sci-Fi</a>
+        <a href="#action">Action</a>
+        <a href="#thriller">Thriller</a>
+        <a href="#romance">Romance</a>
+        <a href="#adventure">Adventure</a>
+      </nav>
+
+     
+      <section class="genre-section" id="fantasy">
+        <div class="section-head"><h2>&#10022; Fantasy</h2><span>Magical worlds</span></div>
+        <div class="movie-grid">
+          <a class="mcard" href="#"><div class="poster"><img src="photo11.png" alt="Harry Potter and the Sorcerer's Stone"></div><h3>Harry Potter and the Sorcerer's Stone</h3><p>2001 &bull; &#9733; 7.6</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="photo4.jpg" alt="Harry Potter and the Chamber of Secrets"></div><h3>Harry Potter and the Chamber of Secrets</h3><p>2002 &bull; &#9733; 7.4</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="photo6.jpg" alt="Harry Potter and the Prisoner of Azkaban"></div><h3>Harry Potter and the Prisoner of Azkaban</h3><p>2004 &bull; &#9733; 7.9</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="photo7.jpg" alt="Harry Potter and the Order of the Phoenix"></div><h3>Harry Potter and the Order of the Phoenix</h3><p>2007 &bull; &#9733; 7.5</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="photo9.png" alt="Harry Potter and the Deathly Hallows: Part 2"></div><h3>Harry Potter and the Deathly Hallows: Part 2</h3><p>2011 &bull; &#9733; 8.1</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.6.jpg" alt="Kalki 2898 AD"></div><h3>Kalki 2898 AD</h3><p>2024 &bull; Epic sci-fi</p></a>
+        </div>
+      </section>
+
+    
+      <section class="genre-section" id="scifi">
+        <div class="section-head"><h2>&#10022; Sci-Fi</h2><span>Beyond imagination</span></div>
+        <div class="movie-grid">
+          <a class="mcard" href="#"><div class="poster"><img src="section2.2.jpg" alt="Interstellar"></div><h3>Interstellar</h3><p>2014 &bull; &#9733; 8.7</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.1.jpg" alt="Dune: Part Two"></div><h3>Dune: Part Two</h3><p>2024 &bull; &#9733; 8.5</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.4.jpg" alt="Inception"></div><h3>Inception</h3><p>2010 &bull; &#9733; 8.8</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.8.jpeg" alt="Stranger Things"></div><h3>Stranger Things</h3><p>2016 &bull; &#9733; 8.7</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.6.jpg" alt="Kalki 2898 AD"></div><h3>Kalki 2898 AD</h3><p>2024 &bull; Epic sci-fi</p></a>
+        </div>
+      </section>
+
+      
+      <section class="genre-section" id="action">
+        <div class="section-head"><h2>&#10022; Action</h2><span>Adrenaline and adventure</span></div>
+        <div class="movie-grid">
+          <a class="mcard" href="#"><div class="poster"><img src="section2.3.jpg" alt="The Batman"></div><h3>The Batman</h3><p>2022 &bull; &#9733; 7.8</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.5.jpg" alt="Spider-Man: Far From Home"></div><h3>Spider-Man: Far From Home</h3><p>2019 &bull; &#9733; 7.4</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.7.jpg" alt="The Traitors"></div><h3>The Traitors</h3><p>Action &bull; Thriller</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.6.jpg" alt="Kalki 2898 AD"></div><h3>Kalki 2898 AD</h3><p>2024 &bull; Epic sci-fi</p></a>
+        </div>
+      </section>
+
+      
+      <section class="genre-section" id="thriller">
+        <div class="section-head"><h2>&#10022; Thriller</h2><span>Mystery and suspense</span></div>
+        <div class="movie-grid">
+          <a class="mcard" href="#"><div class="poster"><img src="section2.9.jpeg" alt="Squid Game"></div><h3>Squid Game</h3><p>2021 &bull; &#9733; 8.0</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.4.jpg" alt="Inception"></div><h3>Inception</h3><p>2010 &bull; &#9733; 8.8</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.3.jpg" alt="The Batman"></div><h3>The Batman</h3><p>2022 &bull; &#9733; 7.8</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.0.jpeg" alt="Bouma"></div><h3>Bouma</h3><p>Coming 12 Nov 2026</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.7.jpg" alt="The Traitors"></div><h3>The Traitors</h3><p>Action &bull; Thriller</p></a>
+        </div>
+      </section>
+
+      
+      <section class="genre-section" id="romance">
+        <div class="section-head"><h2>&#10022; Romance</h2><span>Stories of connection</span></div>
+         <div class="movie-grid">
+          <a class="mcard" href="#"><div class="poster"><img src="romantic.jpg" alt="Romance"></div><h3>Late Summer Letters</h3><p>2021 &bull; &#9733; 8.0</p></a>
+        </section>
+
+    
+      <section class="genre-section" id="adventure">
+        <div class="section-head"><h2>&#10022; Adventure</h2><span>Discover the unknown</span></div>
+        <div class="movie-grid">
+          <a class="mcard" href="#"><div class="poster"><img src="section2.1.jpg" alt="Dune: Part Two"></div><h3>Dune: Part Two</h3><p>2024 &bull; &#9733; 8.5</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.2.jpg" alt="Interstellar"></div><h3>Interstellar</h3><p>2014 &bull; &#9733; 8.7</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.5.jpg" alt="Spider-Man: Far From Home"></div><h3>Spider-Man: Far From Home</h3><p>2019 &bull; &#9733; 7.4</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="section2.8.jpeg" alt="Stranger Things"></div><h3>Stranger Things</h3><p>2016 &bull; &#9733; 8.7</p></a>
+          <a class="mcard" href="#"><div class="poster"><img src="photo6.jpg" alt="Harry Potter and the Sorcerer's Stone"></div><h3>Harry Potter and the Sorcerer's Stone</h3><p>2001 &bull; &#9733; 7.6</p></a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+ 
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <a class="logo" href="website.html">&#10023; MOODFLIX</a>
+        <p class="tagline">Find the film that fits your mood.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="YouTube">&#9654;</a>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 MOODFLIX. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

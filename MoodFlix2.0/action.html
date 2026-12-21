@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Action Movies | MOODFLIX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="website.css">
+
+  
+  <style>
+    .page-hero { display: flex; align-items: center; min-height: 330px; padding: 3rem 2rem; background: linear-gradient(90deg, var(--navy) 0%, rgba(8, 13, 20, 0.7) 45%, rgba(8, 13, 20, 0) 100%), url("images/hogwarts.jpg") right center / cover no-repeat, var(--navy); }
+    .page-hero-text { width: 100%; max-width: 1400px; margin: 0 auto; }
+    .eyebrow { font-family: var(--font-head); font-size: 0.85rem; letter-spacing: 0.15em; color: var(--antique); }
+    .page-title { font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 400; font-variant: small-caps; line-height: 1.1; text-shadow: 0 0 30px rgba(217, 182, 129, 0.35); }
+    .page-sub { font-size: 1.6rem; }
+    .section-wide { max-width: none; }
+
+    .section-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+    .section-head h2 { font-size: 1.3rem; font-variant: small-caps; letter-spacing: 0.06em; font-weight: 400; }
+    .section-head::after { content: ""; flex: 1; order: 1; height: 1px; background: linear-gradient(90deg, rgba(217, 182, 129, 0.6), transparent); }
+    .section-head a { order: 2; font-size: 1rem; color: var(--ivory); transition: color 0.3s; }
+    .section-head a:hover { color: var(--gold); }
+    .section-head span { order: 2; font-style: italic; color: var(--antique); }
+
+    .pick { display: flex; gap: 2rem; align-items: center; padding: 1.5rem; margin-bottom: 2.5rem; border: var(--border); border-radius: 12px; box-shadow: inset 0 0 30px rgba(217, 182, 129, 0.12), var(--glow); background: linear-gradient(90deg, rgba(8, 13, 20, 0.95), rgba(16, 24, 32, 0.8)); }
+    .pick img { width: clamp(150px, 18vw, 240px); aspect-ratio: 2 / 3; object-fit: cover; border: var(--border); border-radius: 8px; box-shadow: var(--glow); flex: 0 0 auto; }
+    .pick h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 400; font-variant: small-caps; line-height: 1.15; margin: 0.3rem 0; }
+    .pick .meta { color: var(--antique); margin-bottom: 1rem; }
+    .pick .desc { max-width: 620px; margin-bottom: 1.5rem; }
+    @media (max-width: 700px) { .pick { flex-direction: column; text-align: center; } .pick .hero-buttons { justify-content: center; } }
+
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; padding: 1rem 0.5rem; margin-bottom: 2rem; }
+    .feature-card { display: flex; gap: 1.2rem; padding: 1rem; border: var(--border); border-radius: 10px; background: rgba(16, 24, 32, 0.88); box-shadow: inset 0 0 24px rgba(217, 182, 129, 0.08); }
+    .feature-card img { width: 120px; align-self: flex-start; aspect-ratio: 2 / 3; object-fit: cover; border: var(--border); border-radius: 6px; flex: 0 0 auto; }
+    .feature-card h3 { font-family: var(--font-body); font-size: 1.5rem; color: var(--ivory); }
+    .feature-card .meta { color: var(--antique); margin: 0.2rem 0 0.6rem; font-size: 1rem; }
+
+    .genre-nav { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1rem; }
+    .genre-nav a { padding: 0.55rem 1.2rem; border: var(--border); border-radius: 999px; background: rgba(16, 24, 32, 0.8); transition: background 0.3s, color 0.3s, box-shadow 0.3s; }
+    .genre-nav a:hover { background: var(--antique); color: var(--navy); box-shadow: var(--glow); }
+  </style>
+</head>
+<body>
+
+  
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="website.html">&#10023; MOODFLIX</a>
+      <ul class="nav-links">
+        <li><a href="website.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a class="active" href="genres.html">Genres</a></li>
+        <li><a href="watchlist.html">Watchlist</a></li>
+      </ul>
+      <div class="nav-actions">
+        <input class="search" type="search" placeholder="Search movies" aria-label="Search movies">
+        <a class="btn" href="signin.html">Sign In</a>
+        <a class="btn btn-gold" href="register.html">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+   
+    <section class="page-hero">
+      <div class="page-hero-text">
+        <span class="eyebrow">&#10022; GENRE</span>
+        <h1 class="page-title">Action</h1>
+        <p class="page-sub">Adrenaline and adventure</p>
+      </div>
+    </section>
+
+    <div class="section section-wide">
+
+      
+      <section class="pick">
+        <img src="section2.3.jpg" alt="The Batman poster">
+        <div>
+          <span class="eyebrow">&#10022; TOP PICK IN ACTION</span>
+          <h2>The Batman</h2>
+          <p class="meta">2022 &bull; Action &bull; Crime &bull; &#9733; 7.8</p>
+          <p class="desc">In his second year fighting crime, Batman follows cryptic clues left by the Riddler and uncovers corruption reaching deep into Gotham.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-gold btn-pill" href="signin.html">+ Add to Watchlist</a>
+            <a class="btn btn-pill" href="genres.html#action">See all Action</a>
+          </div>
+        </div>
+      </section>
+
+      
+      <section>
+        <div class="section-head"><h2>&#10022; Recommended in Action</h2><span>Adrenaline and adventure</span></div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <img src="section2.5.jpg" alt="Spider-Man: Far From Home poster">
+            <div>
+              <h3>Spider-Man: Far From Home</h3>
+              <p class="meta">2019 &bull; Action &bull; Adventure &bull; &#9733; 7.4</p>
+              <p>Peter Parker's school trip across Europe is interrupted when Nick Fury asks him to help stop elemental creatures with a mysterious new ally.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="section2.7.jpg" alt="The Traitors poster">
+            <div>
+              <h3>The Traitors</h3>
+              <p class="meta">Action &bull; Thriller</p>
+              <p>A tense action thriller. Full details coming soon.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="section2.6.jpg" alt="Kalki 2898 AD poster">
+            <div>
+              <h3>Kalki 2898 AD</h3>
+              <p class="meta">2024 &bull; Epic sci-fi</p>
+              <p>In a ruined future world, a bounty hunter, a warrior and a mysterious expectant mother are drawn into a war over the birth of a prophesied saviour.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      
+      <section>
+        <div class="section-head"><h2>&#10022; More Genres</h2><a href="genres.html">View All Genres &rarr;</a></div>
+        <nav class="genre-nav" aria-label="Other genres">
+          <a href="fantasy.html">Fantasy</a>
+          <a href="scifi.html">Sci-Fi</a>
+          <a href="thriller.html">Thriller</a>
+          <a href="romance.html">Romance</a>
+          <a href="adventure.html">Adventure</a>
+        </nav>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <a class="logo" href="website.html">&#10023; MOODFLIX</a>
+        <p class="tagline">Find the film that fits your mood.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="YouTube">&#9654;</a>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 MOODFLIX. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
